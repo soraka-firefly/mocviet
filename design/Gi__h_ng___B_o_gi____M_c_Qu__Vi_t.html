@@ -1,0 +1,311 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ hàng &amp; Báo giá — Mộc Quế Việt</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e4cd97cda92023cf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sand-beige': '#F4EFE6',
+        'cinnamon-red': '#9A3412',
+        'olive-green': '#3F6212',
+        'earth-brown': '#292524',
+        'primary': '#9A3412',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDE8',
+        'on-primary-container': '#5F1600',
+        'secondary': '#3F6212',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E8F1D8',
+        'on-secondary-container': '#1E3700',
+        'tertiary': '#78350F',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FEF3C7',
+        'on-tertiary-container': '#451A03',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F4EFE6',
+        'on-background': '#292524',
+        'surface': '#F4EFE6',
+        'surface-dim': '#E3DAC9',
+        'surface-bright': '#FAF7F2',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAF7F2',
+        'surface-container': '#ECE5D8',
+        'surface-container-high': '#E3DAC9',
+        'surface-container-highest': '#D8CEBC',
+        'on-surface': '#292524',
+        'on-surface-variant': '#57423C',
+        'outline': '#8B716A',
+        'outline-variant': '#D6CBB8',
+        'inverse-surface': '#292524',
+        'inverse-on-surface': '#F4EFE6',
+        'inverse-primary': '#FFB59F',
+        'shadow': '#292524',
+        'scrim': '#1E1B1A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'arch': '999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&amp;family=Roboto:wght@400;500;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Header Shell -->
+  <header class="sticky top-0 z-40 w-full bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-6">
+      <a href="../home/Home.html" class="flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBflEAFa_0jCZLS9Q4xpKC4xYd-VxkGqxezrABZxX_tW94XVlId7MIaigIU0xId5fC3rTFIz-wr-sJPdzAoD2PIbT5QlL8-4u43h_sdEf82JaA1HcxKAvs3jcrkG92u6pErEk_ChntHl4u5b7hIKvq3bMLbuNzk-naaSLe7hrpXDcxhWeg3z3ob1HjVDleoWMcMLl0_Nm1I483OxZsjB7iRQAD-Ao-ezd6Ue33fSS9Z_6Qeb7x7R5j8Rr6BAg" alt="Logo Mộc Quế Việt" class="w-11 h-11 rounded-full object-cover border border-outline-variant" data-stitch-original-src="dfd61d9ff1845c2b===../../images/moc_que_viet_logo.jpg">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-tight">Mộc Quế Việt</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Organic Spice Export</span>
+        </div>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-8">
+        <a href="../home/Home.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Trang chủ</a>
+        <a href="../products/Products.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Sản phẩm</a>
+        <a href="../about/AboutUs.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Về chúng tôi</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Liên hệ</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="../cart/Cart.html" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center gap-2 rounded-full border-2 border-primary bg-surface-container-lowest px-4 py-2 font-label text-label-lg text-primary">
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-lg" class="hidden sm:inline">Giỏ hàng</span>
+          <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-primary text-on-primary font-label text-label-sm tabular-nums">3</span>
+        </a>
+        <a href="../contact/Contact.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden md:inline-flex items-center justify-center rounded-full bg-secondary text-on-secondary px-5 py-2.5 font-label text-label-lg transition-colors duration-state-change hover:bg-on-secondary-container">
+          <span data-design-text-token="label-lg">Báo giá sỉ B2B</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl mx-auto px-page-margin py-10 w-full flex flex-col gap-10">
+    <div class="flex flex-col gap-2">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-secondary">Đơn hàng kết hợp Sỉ &amp; Lẻ</span>
+      <h1 data-design-text-token="display-md" class="font-headline text-display-md text-on-surface">
+        Giỏ Hàng &amp; Yêu Cầu Báo Giá Xuất Khẩu
+      </h1>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <!-- Left: Cart Items -->
+      <div class="lg:col-span-8 flex flex-col gap-8">
+        <!-- B2B Wholesale Section -->
+        <section class="rounded-lg bg-surface-container-lowest border border-outline-variant p-6 flex flex-col gap-5">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-secondary" aria-hidden="true">local_shipping</span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Lô hàng Sỉ Xuất Khẩu (B2B FOB)</h2>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full">FOB Hải Phòng</span>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 py-2">
+            <div class="flex items-center gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsA_aHF3NcYfQsc-PIjnlMVoEcFWXdFbXeo7TcXsJvpdsA5h2WqxFkyNe4TOAeTNdA3Bw2EOCuSeRG1ZDyQvL9k3wyEtDBq3Pd9i-2QyYnPLRrpbOOMnJaOrMc6k5V__5tDmBhKQwz424AKii4XQbDcPamA1tBVQWi0QgmLtxt6O5zkvxVOonR56nlI-ngE7pkMRsV0BmoN1TVP8jZCUHDlWEAe56TZgJKzGUy_k1hbLzfDDK4mIYSCnoZKpFcJhI" alt="Quế Thanh Hữu Cơ" class="w-20 h-20 rounded-md object-cover border border-outline-variant" data-stitch-original-src="0fe28d2ea88152e5===../../images/spice_cinnamon_quills.jpg">
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">Quế Thanh Hữu Cơ Yên Bái (Grade A)</h3>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Tinh dầu 4.8% • Thùng carton 10kg • Lô #MQV-2608</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">$4.90 / kg</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container-low px-3 py-1 gap-3">
+                <button type="button" aria-label="Giảm" class="font-label text-label-lg">-</button>
+                <span class="font-mono text-mono-md tabular-nums">500 kg</span>
+                <button type="button" aria-label="Tăng" class="font-label text-label-lg">+</button>
+              </div>
+              <span data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface tabular-nums">$2,450</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- B2C Retail Section -->
+        <section class="rounded-lg bg-surface-container-lowest border border-outline-variant p-6 flex flex-col gap-5">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary" aria-hidden="true">inventory_2</span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Đơn hàng Lẻ &amp; Mẫu Thử (B2C)</h2>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm bg-primary-container text-on-primary-container px-3 py-1 rounded-full">Giao toàn quốc 2–4 ngày</span>
+          </div>
+
+          <div class="flex flex-col divide-y divide-outline-variant">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 py-4">
+              <div class="flex items-center gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsMMTcfpyExJcelp6pcq6dRiMbtsoXwRSVNQDZufE2wGhEJ8w4i4yQT2wz-8LTlFCQX4mzG0CzbpQBQlF9ncgiiDxVd4OLz77244RmD4rVLUqOBAP_JXLy-2NNshbNDt1wnQdZXHSXUJGhYrVI-VsCJJ3dp7M7ADbM0TSTg419xU-2pnW9FxHxyXJjetoeGdmsAPeORtEWjA_T6l_UvY39vRAX_N7lvs5UzbOP2euiC5Q_wDPazF8ZerEt" alt="Hoa Hồi Lạng Sơn" class="w-20 h-20 rounded-md object-cover border border-outline-variant" data-stitch-original-src="97f61a6ca24cdf3b===../../images/spice_star_anise.jpg">
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">Hoa Hồi Cánh Đều Lạng Sơn (500g)</h3>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Tinh dầu 5.2% • Túi Kraft hữu cơ</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">285.000đ</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container-low px-3 py-1 gap-3">
+                  <button type="button" aria-label="Giảm" class="font-label text-label-lg">-</button>
+                  <span class="font-mono text-mono-md tabular-nums">2</span>
+                  <button type="button" aria-label="Tăng" class="font-label text-label-lg">+</button>
+                </div>
+                <span data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface tabular-nums">570.000đ</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 py-4">
+              <div class="flex items-center gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLeAfQmVksqml1eYXkRed2tMpnKHAWcnC63ETpTbmnbJNlga4Dd5MntE0U0e2WJrPeDodufXiz7Z4zYqrSMTjyN8cCITkV39sQIbYGzOnJfZqp3_06YP3w1njnLTBf0uamExbLoSPZSpC70ekL55Nd82qCx1-Sqs51YXD81oVCm30kPBteXQANwiGjeLKFvkLHE7NHY1tMi5IGrCuWTMXk3Md1I0ftCyQl5QmnJG5s85xq7aZswwG4sqng_-M" alt="Tiêu Đen Phú Quốc" class="w-20 h-20 rounded-md object-cover border border-outline-variant" data-stitch-original-src="0701a60ee237ff2b===../../images/spice_black_pepper.jpg">
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">Tiêu Đen Hữu Cơ Phú Quốc (500g)</h3>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Piperine 4.6% • Hũ thủy tinh nắp gỗ</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">310.000đ</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container-low px-3 py-1 gap-3">
+                  <button type="button" aria-label="Giảm" class="font-label text-label-lg">-</button>
+                  <span class="font-mono text-mono-md tabular-nums">1</span>
+                  <button type="button" aria-label="Tăng" class="font-label text-label-lg">+</button>
+                </div>
+                <span data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface tabular-nums">310.000đ</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right: Order & Quote Summary -->
+      <aside class="lg:col-span-4 rounded-lg bg-surface-container-low border border-outline-variant p-6 flex flex-col gap-6">
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Tóm tắt đơn hàng</h2>
+
+        <div class="flex flex-col gap-3 border-b border-outline-variant pb-4">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Tạm tính Sỉ (B2B FOB)</span>
+            <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface tabular-nums">$2,450.00</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Tạm tính Lẻ (B2C)</span>
+            <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface tabular-nums">880.000đ</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Chứng từ COA &amp; Phyto</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">Bao gồm</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-6 py-3.5 font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Thanh toán đơn lẻ (880.000đ)</span>
+          </button>
+          <a href="../contact/Contact.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center rounded-full bg-secondary text-on-secondary px-5 py-2.5 font-label text-label-lg hover:bg-on-secondary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Gửi yêu cầu Hợp đồng B2B</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Shared Footer Shell -->
+  <footer class="w-full bg-inverse-surface text-inverse-on-surface border-t border-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBflEAFa_0jCZLS9Q4xpKC4xYd-VxkGqxezrABZxX_tW94XVlId7MIaigIU0xId5fC3rTFIz-wr-sJPdzAoD2PIbT5QlL8-4u43h_sdEf82JaA1HcxKAvs3jcrkG92u6pErEk_ChntHl4u5b7hIKvq3bMLbuNzk-naaSLe7hrpXDcxhWeg3z3ob1HjVDleoWMcMLl0_Nm1I483OxZsjB7iRQAD-Ao-ezd6Ue33fSS9Z_6Qeb7x7R5j8Rr6BAg" alt="Logo Mộc Quế Việt" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="dfd61d9ff1845c2b===../../images/moc_que_viet_logo.jpg">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-inverse-on-surface">Mộc Quế Việt</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-inverse-on-surface/80">
+          Công ty Xuất khẩu Gia vị &amp; Nông sản Hữu cơ Việt Nam. Kết nối tinh hoa bản địa với thị trường quốc tế.
+        </p>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-inverse-primary mb-1">Sản phẩm</span>
+        <a href="../products/Products.html" class="font-body text-body-md text-inverse-on-surface/80 hover:text-inverse-on-surface">Quế Thanh &amp; Tinh Dầu</a>
+        <a href="../products/Products.html" class="font-body text-body-md text-inverse-on-surface/80 hover:text-inverse-on-surface">Hoa Hồi Lạng Sơn</a>
+        <a href="../products/Products.html" class="font-body text-body-md text-inverse-on-surface/80 hover:text-inverse-on-surface">Hồ Tiêu Phú Quốc</a>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-inverse-primary mb-1">Doanh nghiệp</span>
+        <a href="../about/AboutUs.html" class="font-body text-body-md text-inverse-on-surface/80 hover:text-inverse-on-surface">Về chúng tôi</a>
+        <a href="../contact/Contact.html" class="font-body text-body-md text-inverse-on-surface/80 hover:text-inverse-on-surface">Liên hệ xuất khẩu</a>
+        <a href="../cart/Cart.html" class="font-body text-body-md text-inverse-on-surface/80 hover:text-inverse-on-surface">Giỏ hàng &amp; Báo giá</a>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-inverse-primary mb-1">Trụ sở &amp; Nhà máy</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-inverse-on-surface/80">Văn Yên, Yên Bái &amp; Ba Đình, Hà Nội</p>
+        <p data-design-text-token="mono-md" class="font-mono text-mono-md text-inverse-on-surface/80">export@mocqueviet.vn</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

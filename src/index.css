@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sand-beige: #F4EFE6;
+  --color-cinnamon-red: #9A3412;
+  --color-olive-green: #3F6212;
+  --color-earth-brown: #292524;
+
+  --color-primary: #9A3412;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #FFEDE8;
+  --color-on-primary-container: #5F1600;
+
+  --color-secondary: #3F6212;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #E8F1D8;
+  --color-on-secondary-container: #1E3700;
+
+  --color-tertiary: #78350F;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #FEF3C7;
+  --color-on-tertiary-container: #451A03;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-background: #F4EFE6;
+  --color-on-background: #292524;
+  --color-surface: #F4EFE6;
+  --color-surface-dim: #E3DAC9;
+  --color-surface-bright: #FAF7F2;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #FAF7F2;
+  --color-surface-container: #ECE5D8;
+  --color-surface-container-high: #E3DAC9;
+  --color-surface-container-highest: #D8CEBC;
+
+  --color-on-surface: #292524;
+  --color-on-surface-variant: #57423C;
+  --color-outline: #8B716A;
+  --color-outline-variant: #D6CBB8;
+
+  --color-inverse-surface: #292524;
+  --color-inverse-on-surface: #F4EFE6;
+  --color-inverse-primary: #FFB59F;
+  --color-scrim: #1E1B1A;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --radius-arch: 999px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.rounded-t-arch {
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
